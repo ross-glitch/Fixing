@@ -1,0 +1,12 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+The label chapter_11_A_Star is defined twice, at File "game/chapters/chapter_11.rpy", line 865:
+label chapter_11_A_Star:
+and File "game/chapters/chapter_11.rpy", line 904:
+label chapter_11_A_Star:
+
+
+Ren'Py Version: Ren'Py 8.3.0.24082114
+Fri Oct 31 14:33:48 2025
